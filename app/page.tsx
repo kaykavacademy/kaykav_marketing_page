@@ -1,3 +1,4 @@
+import DiscountBanner from "@/components/DiscountBanner";
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 import ImpactMetrics from "@/components/ImpactMetrics";
@@ -14,6 +15,7 @@ import MobileApplyBar from "@/components/MobileApplyBar";
 export default function Home() {
   return (
     <>
+      <DiscountBanner />
       <Header />
       <main>
         <Hero />

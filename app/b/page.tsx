@@ -1,3 +1,4 @@
+import DiscountBanner from "@/components/DiscountBanner";
 import Header from "@/components/Header";
 import Hero2 from "@/components/Hero2";
 import Learn from "@/components/Learn";
@@ -10,6 +11,7 @@ import Footer from "@/components/Footer";
 export default function HomeB() {
   return (
     <>
+      <DiscountBanner />
       <Header />
       <main>
         <Hero2 />
